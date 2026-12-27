@@ -18,11 +18,6 @@
   "extra": {
     "liberu": {
       "name": "payment-gocardless"
-    },
-    "laravel": {
-      "providers": [
-        "Liberu\\Payment\\GoCardless\\GoCardlessPaymentServiceProvider"
-      ]
     }
   },
   "require-dev": {
